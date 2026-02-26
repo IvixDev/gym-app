@@ -1,4 +1,4 @@
-# 🏋️ Personal Fitness Tracker
+# Personal Fitness Tracker
 
 Aplicación web personal para gestionar y registrar entrenamientos de gimnasio.  
 El foco del proyecto es la **simplicidad**, el **uso diario real** y una **arquitectura clara**, evitando complejidad innecesaria en una primera versión.
@@ -90,7 +90,7 @@ Esta pantalla está diseñada para **uso rápido y repetitivo**, minimizando fri
 
 ---
 
-## 🗄️ Modelo de datos (conceptual)
+## Modelo de datos (conceptual)
 
 - **Workouts**
   - Nombre
